@@ -20,8 +20,9 @@ An end-to-end, fully offline Apple Silicon (MLX) training, distillation, and eva
 - [`tokenizer/`](tokenizer/): Frozen `looplm-8192.model` and `.vocab`.
 - [`benchmarks/`](benchmarks/): Private **LoopBench** (`core` + `extended`, `dev` + `test`) and **Language Modeling** holdout (`dev.jsonl.gz`, `test.jsonl.gz`), plus [`build_loopbench.py`](benchmarks/build_loopbench.py) and [`data_profile.json`](benchmarks/data_profile.json).
 - [`distillation/`](distillation/): Program-verified Gemma 4 E2B distillation datasets (`D1-program-answers.jsonl`, `D2-gemma-verified.jsonl`, and 1,200 Simplified Chinese summary/rewrite pairs in `sft-zh-assistant-distilled.jsonl`).
-- [`results/`](results/): Complete per-step training `metrics.jsonl`, `config.json`, and evaluation summaries across all stages (`C100M` → `C200M-enriched` → `C300M-zh` → `C300M-zh-SFT` → `C500M-zh-pure` → `C500M-zh-pure-SFT`).
+- [`results/`](results/): Complete per-step training `metrics.jsonl`, `config.json`, and evaluation summaries across all stages (`C100M` → `C200M-enriched` → `C300M-zh` → `C300M-zh-SFT` → `C500M-zh-pure` → `C500M-zh-pure-SFT`), including [`paper-diagnostics-2026-12-07.json`](results/evaluations/paper-diagnostics-2026-12-07.json).
 - [`docs/`](docs/): Archive summary and offline verification manifests.
+- [`paper/`](paper/): Full 10-page Chinese research report ([`LoopLM-Paper.pdf`](paper/LoopLM-Paper.pdf)).
 
 ---
 
@@ -43,7 +44,11 @@ An end-to-end, fully offline Apple Silicon (MLX) training, distillation, and eva
   - CLUE 1.0 ChID (23,209 blanks): `14.43%`
   - CLUE 1.0 C³ (3,892 questions): `35.79%`
   - LoopBench Core (4,000 items): `4.50%` (`id` `8.06%`, `length_ood` `3.19%`, `format_ood` `0.00%`)
-- **Key Takeaway**: Concentrating the final 200M tokens on pure Simplified Chinese via macOS `CFStringTransform` + FP16 mixed-precision (`~1,672 tok/s` on Apple M2) cut pure Simplified Chinese perplexity by ~25% (`28.91 → 21.58` web, `18.61 → 14.40` wiki), while naturally trading off Traditional Chinese capacity (`C300M-zh-SFT` remains the balanced Trad+Simp checkpoint).
+- **Paired Script-Variant Counterfactual & Recurrence-Depth Ablation ([`results/evaluations/paper-diagnostics-2026-12-07.json`](results/evaluations/paper-diagnostics-2026-12-07.json))**:
+  - **Frozen Test T2S Counterfactual (698 docs, 505K tokens)**: On untouched Simplified Chinese (`140` docs), `C500M-zh-pure` drops PPL from `10.23` (`C300M-zh-SFT`) to **`8.72`** (`-14.7%`); on Traditional-containing docs converted with `CFStringTransform` (`342` docs), PPL drops from `25.83` to **`18.89`** (`-26.9%`), bringing overall T2S test PPL from `12.35` down to **`11.18`** (`-9.5%`), whereas unnormalized Traditional text increases from `24.83` to `229.25`.
+  - **Recurrence Depth (`R=1..8` on frozen dev)**: Monotonic refinement from `R=1 → 4` (`60.13 → 10.93` on `C300M-zh-SFT`, `63.91 → 9.95` on `C500M-zh-pure` T2S dev PPL) and monotonic degradation for `R>4` (`13.51` and `12.69` at `R=8`), showing fixed-`R` training does not extrapolate at test time.
+  - **Apple M2 Precision Micro-Benchmark**: `mx.compile` + FP16 mixed precision (`mb=2`) reaches **`1,946.7 tok/s`** (`+51.0%` over eager FP32 `1,288.9 tok/s`, and `+14.6%` over compiled BF16 `1,698.0 tok/s`).
+- **Key Takeaway**: Concentrating the final 200M tokens on pure Simplified Chinese via macOS `CFStringTransform` + FP16 mixed-precision (`1,641 tok/s` sustained over 6,104 steps on Apple M2) cut pure Simplified Chinese perplexity substantially across both dev and frozen test sets, while naturally trading off Traditional Chinese capacity (`C300M-zh-SFT` remains the balanced Trad+Simp checkpoint).
 
 ---
 

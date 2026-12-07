@@ -1,0 +1,218 @@
+{
+  "checkpoint": "./runs/C100M-SFT/checkpoints/step-00000375",
+  "model_sha256": "8da5f94db5d62a712dfca4f13b399d5dc68c657c398bbc8b0c84d332efabce0e",
+  "variant": "C",
+  "training_branch": null,
+  "training_tokens": 137475,
+  "split": "dev",
+  "suite": "lm-loopbench",
+  "context": 512,
+  "repeats": 4,
+  "item_limit": null,
+  "max_new_tokens": 64,
+  "benchmarks": {
+    "language_modeling": {
+      "overall": {
+        "documents": 167,
+        "tokens": 106775,
+        "utf8_bytes": 255546,
+        "nll_per_token": 2.5803828590269586,
+        "perplexity": 13.202191770481333,
+        "bits_per_byte": 1.5554611911819358,
+        "next_token_accuracy": 0.506045422617654
+      },
+      "domains": {
+        "zh_general": {
+          "documents": 117,
+          "tokens": 70485,
+          "utf8_bytes": 188886,
+          "nll_per_token": 3.1773378032449715,
+          "perplexity": 23.982821500398217,
+          "bits_per_byte": 1.7105464155180607,
+          "next_token_accuracy": 0.4274384620841314
+        },
+        "math_logic": {
+          "documents": 40,
+          "tokens": 20082,
+          "utf8_bytes": 41218,
+          "nll_per_token": 1.3009084400285609,
+          "perplexity": 3.67263151811527,
+          "bits_per_byte": 0.9144107395388565,
+          "next_token_accuracy": 0.6720944129070809
+        },
+        "code": {
+          "documents": 10,
+          "tokens": 16208,
+          "utf8_bytes": 25442,
+          "nll_per_token": 1.5696496432766627,
+          "perplexity": 4.804964447236955,
+          "bits_per_byte": 1.4426316114268505,
+          "next_token_accuracy": 0.642152023692004
+        }
+      }
+    },
+    "loopbench_core": {
+      "overall": {
+        "items": 600,
+        "correct": 15,
+        "skipped": 0,
+        "format_errors": 30,
+        "truncated_prompts": 0,
+        "accuracy": 0.025
+      },
+      "task:arithmetic": {
+        "items": 150,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "regime:id": {
+        "items": 240,
+        "correct": 10,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.041666666666666664
+      },
+      "arithmetic:id": {
+        "items": 60,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "regime:length_ood": {
+        "items": 240,
+        "correct": 4,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.016666666666666666
+      },
+      "arithmetic:length_ood": {
+        "items": 60,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "regime:format_ood": {
+        "items": 120,
+        "correct": 1,
+        "skipped": 0,
+        "format_errors": 30,
+        "truncated_prompts": 0,
+        "accuracy": 0.008333333333333333
+      },
+      "arithmetic:format_ood": {
+        "items": 30,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "task:chain": {
+        "items": 150,
+        "correct": 4,
+        "skipped": 0,
+        "format_errors": 30,
+        "truncated_prompts": 0,
+        "accuracy": 0.02666666666666667
+      },
+      "chain:id": {
+        "items": 60,
+        "correct": 2,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.03333333333333333
+      },
+      "chain:length_ood": {
+        "items": 60,
+        "correct": 2,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.03333333333333333
+      },
+      "chain:format_ood": {
+        "items": 30,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 30,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "task:state": {
+        "items": 150,
+        "correct": 2,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.013333333333333334
+      },
+      "state:id": {
+        "items": 60,
+        "correct": 2,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.03333333333333333
+      },
+      "state:length_ood": {
+        "items": 60,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "state:format_ood": {
+        "items": 30,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "task:retrieve": {
+        "items": 150,
+        "correct": 9,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.06
+      },
+      "retrieve:id": {
+        "items": 60,
+        "correct": 6,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.1
+      },
+      "retrieve:length_ood": {
+        "items": 60,
+        "correct": 2,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.03333333333333333
+      },
+      "retrieve:format_ood": {
+        "items": 30,
+        "correct": 1,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.03333333333333333
+      }
+    }
+  },
+  "training_objective": "assistant_only"
+}

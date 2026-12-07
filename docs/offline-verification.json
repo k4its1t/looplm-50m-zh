@@ -1,0 +1,254 @@
+{
+  "date_asia_shanghai": "2026-12-01",
+  "host": {
+    "chip": "Apple M2",
+    "macos": "27.2",
+    "architecture": "arm64",
+    "unified_memory_bytes": 8589934592,
+    "python": "3.12.14"
+  },
+  "offline": {
+    "sandbox_network_denied": true,
+    "metal_matrix_multiplication_result": [
+      [
+        2.0,
+        2.0
+      ],
+      [
+        2.0,
+        2.0
+      ]
+    ],
+    "cold_install_from_bundled_wheels_verified": true,
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-metal": "0.32.5",
+      "numpy": "2.2.6",
+      "pyarrow": "26.0.1",
+      "sentencepiece": "0.2.3",
+      "pyahocorasick": "2.2.0"
+    }
+  },
+  "formal_pack": {
+    "manifest_sha256": "ec69bfb59a2d0c08b46c7d2fa920f3dc7e9899506a7c565a118b4d694510e368",
+    "pretrain_target_tokens": 100000000,
+    "continuation_target_tokens_per_branch": 1000000,
+    "paired_examples": 1000,
+    "branch_allocations": {
+      "D0": {
+        "zh_general": 600000,
+        "math_logic": 150000,
+        "code": 100000,
+        "instruction_qa": 100000,
+        "synthetic": 50000
+      },
+      "D1": {
+        "zh_general": 543126,
+        "math_logic": 135781,
+        "code": 90521,
+        "instruction_qa": 90521,
+        "synthetic": 45261,
+        "teacher": 94790
+      },
+      "D2": {
+        "zh_general": 527823,
+        "math_logic": 131955,
+        "code": 87971,
+        "instruction_qa": 87970,
+        "synthetic": 43986,
+        "teacher": 120295
+      }
+    },
+    "protected_normalized_spans": 333124,
+    "candidate_documents_matching_protected_spans": 317
+  },
+  "C_smoke": {
+    "optimizer_updates": 1,
+    "parameters": 52307712,
+    "weights_dtype": "float32",
+    "context": 512,
+    "repeats": 4,
+    "micro_batch_size": 1,
+    "gradient_accumulation": 64,
+    "targets": 32768,
+    "loss": 9.454493582248688,
+    "gradient_norm": 18.754859924316406,
+    "learning_rate": 4.915199999999999e-06,
+    "seconds": 24.134262833977118,
+    "tokens_per_second": 1357.7377616799624,
+    "mlx_peak_mib": 2632.097625732422
+  },
+  "A_smoke": {
+    "pretraining_steps": 19,
+    "pretraining_target_tokens": 4613,
+    "resume_cursors_match": true,
+    "max_absolute_difference_vs_uninterrupted": {
+      "model.safetensors": 1.1920928955078125e-07,
+      "optimizer.safetensors": 1.6298145055770874e-09
+    },
+    "branches": {
+      "D0": {
+        "steps": 9,
+        "target_tokens": 2048,
+        "teacher_target_tokens": 0,
+        "initial_weights_exact_match": true
+      },
+      "D1": {
+        "steps": 9,
+        "target_tokens": 2048,
+        "teacher_target_tokens": 336,
+        "initial_weights_exact_match": true
+      },
+      "D2": {
+        "steps": 9,
+        "target_tokens": 2048,
+        "teacher_target_tokens": 577,
+        "initial_weights_exact_match": true
+      }
+    },
+    "interrupt_and_resume": {
+      "launcher": "caffeinate -i bash run.sh",
+      "signal": "SIGINT to foreground process group",
+      "launcher_exit_status": 130,
+      "saved_step": 2,
+      "resumed_to_step": 9,
+      "resumed_to_tokens": 2048,
+      "uncommitted_metrics_replaced": true,
+      "dataset_manifest_bound": true,
+      "max_absolute_weight_difference_vs_uninterrupted": 1.1920928955078125e-07,
+      "max_absolute_optimizer_difference_vs_uninterrupted": 8.731149137020111e-10
+    }
+  },
+  "evaluation_smoke": [
+    {
+      "split": "dev",
+      "suite": "core",
+      "variant": "A",
+      "item_limit": 1,
+      "scored_or_reported_rows": 13,
+      "benchmarks": [
+        "c3",
+        "chid",
+        "language_modeling",
+        "loopbench_core"
+      ]
+    },
+    {
+      "split": "test",
+      "suite": "all",
+      "variant": "C",
+      "item_limit": 1,
+      "scored_or_reported_rows": 24,
+      "benchmarks": [
+        "arc_easy",
+        "c3",
+        "chid",
+        "hellaswag",
+        "lambada_openai",
+        "language_modeling",
+        "loopbench_core",
+        "loopbench_extended",
+        "piqa",
+        "winogrande"
+      ]
+    }
+  ],
+  "evaluation_numerical_check": {
+    "logits_maximum_absolute_error": {
+      "prefill": 3.814697265625e-06,
+      "multiple_cached_tokens": 2.6226043701171875e-06,
+      "single_cached_tokens": 4.0531158447265625e-06,
+      "continuation_log_score": 9.5367431640625e-07
+    },
+    "sliding_window_targets_verified": 1501
+  },
+  "frozen_evaluation_inputs_parsed": {
+    "dev": {
+      "core": {
+        "arithmetic": 150,
+        "chain": 150,
+        "state": 150,
+        "retrieve": 150
+      },
+      "extended": {
+        "graph": 150,
+        "copy": 150,
+        "sort": 150,
+        "dsl": 150
+      },
+      "language_modeling": {
+        "zh_general": 117,
+        "math_logic": 40,
+        "code": 10
+      },
+      "chid": {
+        "groups": 3218,
+        "blanks": 23011,
+        "repeated_group_gold": 0,
+        "max_choices": 10
+      },
+      "c3": 3816,
+      "arc_easy": 570
+    },
+    "test": {
+      "core": {
+        "arithmetic": 1000,
+        "chain": 1000,
+        "state": 1000,
+        "retrieve": 1000
+      },
+      "extended": {
+        "graph": 1000,
+        "copy": 1000,
+        "sort": 1000,
+        "dsl": 1000
+      },
+      "language_modeling": {
+        "zh_general": 482,
+        "math_logic": 202,
+        "code": 14
+      },
+      "chid": {
+        "groups": 3231,
+        "blanks": 23209,
+        "repeated_group_gold": 0,
+        "max_choices": 10
+      },
+      "c3": 3892,
+      "arc_easy": 2376,
+      "piqa": 1838,
+      "hellaswag": 10042,
+      "winogrande": 1267,
+      "lambada_openai": 5153
+    }
+  },
+  "loopbench_prompt_lengths": {
+    "dev": {
+      "core": {
+        "maximum_prompt_tokens": 262,
+        "not_scored_at_context_512": 0,
+        "not_scored_at_context_256": 1
+      },
+      "extended": {
+        "maximum_prompt_tokens": 426,
+        "not_scored_at_context_512": 0,
+        "not_scored_at_context_256": 88
+      }
+    },
+    "test": {
+      "core": {
+        "maximum_prompt_tokens": 277,
+        "not_scored_at_context_512": 0,
+        "not_scored_at_context_256": 45
+      },
+      "extended": {
+        "maximum_prompt_tokens": 438,
+        "not_scored_at_context_512": 0,
+        "not_scored_at_context_256": 565
+      }
+    }
+  },
+  "formal_pretraining_started": false,
+  "formal_branch_training_started": false,
+  "complete_C_runtime_and_model_quality_measured": false
+}

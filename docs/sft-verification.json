@@ -1,0 +1,55 @@
+{
+  "network_denied": true,
+  "parent_checkpoint": "./runs/C100M/checkpoints/step-00003052",
+  "pack_sha256": "902a354b9453205e3c9f67d77ddd63afdd08acb6f452f202dd39c9a69f2e7b12",
+  "supervised_examples": 6000,
+  "answer_targets_including_eos": 137475,
+  "planned_updates": 375,
+  "verified_prompt_completion_boundaries": 6000,
+  "enriched_selection_overlap": 0,
+  "excluded_enriched_training_examples": 54896,
+  "base_weights_exact_match_at_start": true,
+  "loss_max_abs_error_against_explicit_answer_slice": 0.0,
+  "scratch_resume_after_step": 1,
+  "scratch_updates": [
+    {
+      "step": 1,
+      "tokens": 603,
+      "targets": 603,
+      "loss": 3.9461230717685885,
+      "gradient_norm": 13.436837196350098,
+      "learning_rate": 6.579378068739771e-06,
+      "seconds": 2.776165666989982,
+      "tokens_per_second": 217.20605768235515,
+      "mlx_peak_mib": 1695.3467483520508
+    },
+    {
+      "step": 2,
+      "tokens": 819,
+      "targets": 216,
+      "loss": 3.938984005539506,
+      "gradient_norm": 14.462377548217773,
+      "learning_rate": 8.936170212765958e-06,
+      "seconds": 1.8393909999867901,
+      "tokens_per_second": 117.43017118250076,
+      "mlx_peak_mib": 1695.382740020752
+    },
+    {
+      "step": 3,
+      "tokens": 1265,
+      "targets": 446,
+      "loss": 3.873469701262333,
+      "gradient_norm": 11.313947677612305,
+      "learning_rate": 1.3802509547190399e-05,
+      "seconds": 1.9967465830268338,
+      "tokens_per_second": 223.3633470522415,
+      "mlx_peak_mib": 1709.0469856262207
+    }
+  ],
+  "scratch_evaluation": {
+    "split": "dev",
+    "suite": "lm-loopbench",
+    "limit": 1
+  },
+  "formal_sft_run_present_at_verification": false
+}

@@ -1,0 +1,35 @@
+{
+  "model": "C200M-enriched",
+  "checkpoint": "./runs/C200M-enriched/checkpoints/step-00003052",
+  "model_sha256": "3afaac85661d6d9eba48450b3e7e983239ca2180efe9623a5d461b3828b138e7",
+  "split": "dev",
+  "network_denied": true,
+  "context": 512,
+  "repeats": 4,
+  "fixed_sample_seed": 20261202,
+  "seconds": 83.74596108298283,
+  "single_item_cross_check": {
+    "items": 22,
+    "max_absolute_log_likelihood_error": 2.384185791015625e-06,
+    "seconds": 5.172112958040088
+  },
+  "chid": {
+    "items": 692,
+    "correct": 81,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 3,
+    "accuracy": 0.11705202312138728,
+    "groups": 96,
+    "group_correct": 0,
+    "group_accuracy": 0.0
+  },
+  "c3": {
+    "items": 256,
+    "correct": 92,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 39,
+    "accuracy": 0.359375
+  }
+}

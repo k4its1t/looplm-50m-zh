@@ -1,0 +1,35 @@
+{
+  "model": "C100M-D1",
+  "checkpoint": "./runs/C100M-D1/checkpoints/step-00000031",
+  "model_sha256": "d998266cd774b5044f9cbe4302402465436704b00baf6b62c8738eccc33ca5af",
+  "split": "dev",
+  "network_denied": true,
+  "context": 512,
+  "repeats": 4,
+  "fixed_sample_seed": 20261202,
+  "seconds": 93.67589229205623,
+  "single_item_cross_check": {
+    "items": 22,
+    "max_absolute_log_likelihood_error": 2.86102294921875e-06,
+    "seconds": 4.8568636670242995
+  },
+  "chid": {
+    "items": 692,
+    "correct": 81,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 3,
+    "accuracy": 0.11705202312138728,
+    "groups": 96,
+    "group_correct": 0,
+    "group_accuracy": 0.0
+  },
+  "c3": {
+    "items": 256,
+    "correct": 84,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 39,
+    "accuracy": 0.328125
+  }
+}

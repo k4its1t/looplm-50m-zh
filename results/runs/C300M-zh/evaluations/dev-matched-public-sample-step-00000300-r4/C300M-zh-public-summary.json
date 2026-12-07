@@ -1,0 +1,33 @@
+{
+  "checkpoint": "./runs/C300M-zh/checkpoints/step-00000300",
+  "model_sha256": "c40908514320be5f0d865d3e5c12702eebf3df4285b0559c881a4fe03b30b793",
+  "split": "dev",
+  "network_denied": true,
+  "context": 512,
+  "repeats": 4,
+  "single_item_cross_check": {
+    "items": 22,
+    "max_absolute_log_likelihood_error": 1.9073486328125e-06,
+    "seconds": 4.906259666080587
+  },
+  "results_sha256": "2991291f4c600dea5f624939bdef207b4c36ada1fe0923bd1a00da0a96a2c062",
+  "chid": {
+    "items": 692,
+    "correct": 89,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 3,
+    "accuracy": 0.12861271676300579,
+    "groups": 96,
+    "group_correct": 0,
+    "group_accuracy": 0.0
+  },
+  "c3": {
+    "items": 256,
+    "correct": 88,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 39,
+    "accuracy": 0.34375
+  }
+}

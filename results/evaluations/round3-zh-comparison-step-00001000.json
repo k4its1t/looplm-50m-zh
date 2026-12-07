@@ -1,0 +1,271 @@
+{
+  "network_denied": true,
+  "round3_dataset_sha256": "27ba549d9d321f7311df80735707854e97d74adfe48217fd4dd8fc39ca244e79",
+  "checkpoints": {
+    "second_round": {
+      "path": "./runs/C200M-enriched/checkpoints/step-00003052",
+      "weight_sha256": "3afaac85661d6d9eba48450b3e7e983239ca2180efe9623a5d461b3828b138e7",
+      "stage_steps": 3052,
+      "cumulative_pretraining_targets": 200000000,
+      "development_summary": "./evaluations/round3-baseline-C200M/summary.json",
+      "matched_public_folder": "./runs/C200M-enriched/evaluations/dev-matched-public-sample-step-00003052-r4"
+    },
+    "step_300": {
+      "path": "./runs/C300M-zh/checkpoints/step-00000300",
+      "weight_sha256": "c40908514320be5f0d865d3e5c12702eebf3df4285b0559c881a4fe03b30b793",
+      "stage_steps": 300,
+      "cumulative_pretraining_targets": 209830400,
+      "development_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00000300-r4/summary.json",
+      "matched_public_folder": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00000300-r4"
+    },
+    "step_1000": {
+      "path": "./runs/C300M-zh/checkpoints/step-00001000",
+      "weight_sha256": "ef005b8579785ae37a3ae115a3d8964bce1a59ffef246abd807f083ef133c580",
+      "stage_steps": 1000,
+      "cumulative_pretraining_targets": 232768000,
+      "development_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00001000-r4/summary.json",
+      "matched_public_folder": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00001000-r4"
+    }
+  },
+  "ppl": {
+    "second_round": {
+      "web": 51.71960527643658,
+      "original": 10.287430595079242,
+      "zh_general": 18.204245887083108,
+      "math_logic": 2.8353089320498825,
+      "code": 4.245021894633253
+    },
+    "step_300": {
+      "web": 41.69600439777998,
+      "original": 10.565058527312045,
+      "zh_general": 18.714791959291688,
+      "math_logic": 2.9033972625396585,
+      "code": 4.355714793209493
+    },
+    "step_1000": {
+      "web": 36.01856170373513,
+      "original": 10.61633176578652,
+      "zh_general": 18.816967313585142,
+      "math_logic": 2.830235427078651,
+      "code": 4.532738658763097
+    }
+  },
+  "web_ppl_paired_by_website": [
+    {
+      "left": "step_1000",
+      "right": "step_300",
+      "sites": 207,
+      "samples": 12000,
+      "seed": 20261203,
+      "ppl_relative_percent": -13.616275170834196,
+      "percentile_95_interval": [
+        -14.252332793399706,
+        -12.98311679424666
+      ]
+    },
+    {
+      "left": "step_1000",
+      "right": "second_round",
+      "sites": 207,
+      "samples": 12000,
+      "seed": 20261203,
+      "ppl_relative_percent": -30.358011219886134,
+      "percentile_95_interval": [
+        -31.735870894864473,
+        -28.976637659994662
+      ]
+    }
+  ],
+  "original_ppl_relative_percent": {
+    "step_300": {
+      "original": 0.48530955452756874,
+      "zh_general": 0.5459604066970325,
+      "math_logic": -2.51986996078557,
+      "code": 4.064174858959602
+    },
+    "second_round": {
+      "original": 3.197116788954091,
+      "zh_general": 3.3658160316148766,
+      "math_logic": -0.17894011174166558,
+      "code": 6.777745115839995
+    }
+  },
+  "years": {
+    "counts": {
+      "second_round": {
+        "correct": 26,
+        "items": 32
+      },
+      "step_300": {
+        "correct": 22,
+        "items": 32
+      },
+      "step_1000": {
+        "correct": 26,
+        "items": 32
+      }
+    },
+    "step_1000_vs_300": {
+      "items": 32,
+      "both_correct": 21,
+      "newly_correct": 5,
+      "newly_incorrect": 1,
+      "both_incorrect": 5,
+      "net_correct": 4
+    },
+    "step_1000_vs_second_round": {
+      "items": 32,
+      "both_correct": 25,
+      "newly_correct": 1,
+      "newly_incorrect": 1,
+      "both_incorrect": 5,
+      "net_correct": 0
+    }
+  },
+  "matched_public": {
+    "chid": {
+      "counts": {
+        "second_round": {
+          "correct": 81,
+          "items": 692
+        },
+        "step_300": {
+          "correct": 89,
+          "items": 692
+        },
+        "step_1000": {
+          "correct": 88,
+          "items": 692
+        }
+      },
+      "step_1000_vs_300": {
+        "items": 692,
+        "both_correct": 52,
+        "newly_correct": 36,
+        "newly_incorrect": 37,
+        "both_incorrect": 567,
+        "net_correct": -1
+      },
+      "step_1000_vs_second_round": {
+        "items": 692,
+        "both_correct": 43,
+        "newly_correct": 45,
+        "newly_incorrect": 38,
+        "both_incorrect": 566,
+        "net_correct": 7
+      }
+    },
+    "c3": {
+      "counts": {
+        "second_round": {
+          "correct": 92,
+          "items": 256
+        },
+        "step_300": {
+          "correct": 88,
+          "items": 256
+        },
+        "step_1000": {
+          "correct": 89,
+          "items": 256
+        }
+      },
+      "step_1000_vs_300": {
+        "items": 256,
+        "both_correct": 78,
+        "newly_correct": 11,
+        "newly_incorrect": 10,
+        "both_incorrect": 157,
+        "net_correct": 1
+      },
+      "step_1000_vs_second_round": {
+        "items": 256,
+        "both_correct": 75,
+        "newly_correct": 14,
+        "newly_incorrect": 17,
+        "both_incorrect": 150,
+        "net_correct": -3
+      }
+    }
+  },
+  "writing_finish_reasons": {
+    "second_round": {
+      "summary": {
+        "stop_token": 13,
+        "generation_limit": 19
+      },
+      "rewrite": {
+        "generation_limit": 28,
+        "stop_token": 4
+      }
+    },
+    "step_300": {
+      "summary": {
+        "stop_token": 11,
+        "generation_limit": 21
+      },
+      "rewrite": {
+        "stop_token": 11,
+        "generation_limit": 21
+      }
+    },
+    "step_1000": {
+      "summary": {
+        "stop_token": 14,
+        "generation_limit": 18
+      },
+      "rewrite": {
+        "stop_token": 14,
+        "generation_limit": 18
+      }
+    }
+  },
+  "writing_review": {
+    "items": 24,
+    "same_prompts_as_pilot_sample": true,
+    "presentation": "Randomly ordered anonymous pairs, judged once by Codex",
+    "usable": {
+      "step_300": 0,
+      "step_1000": 0
+    },
+    "observations_by_prompt": {
+      "summary-02": "两项均反复提及云海景观，缺少交通站和康养项目的主要信息。",
+      "summary-03": "两项均把留鸟和候鸟的英文词混在一起。",
+      "summary-05": "两项均循环复述设备相关短语。",
+      "summary-06": "两项均改错日期并反复续写。源材料混合了两个话题。",
+      "summary-09": "两项均重复同义句，遗漏词义和用法。",
+      "summary-10": "两项都追问无关内容，源材料措辞也有明显噪声。",
+      "summary-12": "两项均循环续写期货价格波动的残句。",
+      "summary-18": "两项均只给出编号或阅读提示。",
+      "summary-25": "两项均未交代陪诊与行业监管问题。",
+      "summary-28": "两项均反复续写末位网友的评论。",
+      "summary-29": "两项均循环复述同一组词句，遗漏剧目和两鼎。",
+      "summary-32": "两项均用同语反复代替概括。",
+      "rewrite-05": "两项均循环列人名，遗漏求助和核查。",
+      "rewrite-06": "两项均在孤立词语后停止。",
+      "rewrite-10": "两项均重复已改错的利率结论。",
+      "rewrite-14": "两项分别输出单字或循环写同一商品。",
+      "rewrite-15": "两项均重复开裂短语，遗漏原因。",
+      "rewrite-18": "两项均只输出食材词或反复罗列。",
+      "rewrite-22": "两项均循环复述术语。",
+      "rewrite-23": "两项均反复续写单个事实或开头。",
+      "rewrite-24": "两项均循环使用泛泛的词句，遗漏主要事实。",
+      "rewrite-28": "两项均反复复述话题词，原文含广告前缀。",
+      "rewrite-30": "两项均反复输出称呼或问候。",
+      "rewrite-32": "两项均只有应答词或笼统的短句。"
+    },
+    "ballot_sha256": "3bf692b38d037f6146c4883b504edc48ed9531d67a1206d02d4f25fef88fb551"
+  },
+  "timing": {
+    "steps_301_to_1000": {
+      "trained_targets_per_second": 1260.129262741548,
+      "hours_to_step_2000": 7.223244861736922,
+      "hours_to_stage_end": 14.820349076669212
+    },
+    "last_100_steps": {
+      "trained_targets_per_second": 1215.9523753727597,
+      "hours_to_step_2000": 7.485673293275047,
+      "hours_to_stage_end": 15.35878866129968
+    }
+  }
+}

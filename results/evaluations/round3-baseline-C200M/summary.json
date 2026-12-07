@@ -1,0 +1,83 @@
+{
+  "checkpoint": "./runs/C200M-enriched/checkpoints/step-00003052",
+  "model_sha256": "3afaac85661d6d9eba48450b3e7e983239ca2180efe9623a5d461b3828b138e7",
+  "network_denied": true,
+  "context": 512,
+  "repeats": 4,
+  "writing_max_new_tokens": 96,
+  "round3_dataset_sha256": "27ba549d9d321f7311df80735707854e97d74adfe48217fd4dd8fc39ca244e79",
+  "legacy_dev_sha256": "99556beb0d500fe57202a92595cdb6c2e7623163c71f9a686aa6b56963a9888b",
+  "stage_steps": 3052,
+  "stage_tokens": 100000000,
+  "cumulative_pretraining_tokens": 200000000,
+  "web_dev": {
+    "documents": 259,
+    "tokens": 287620,
+    "utf8_bytes": 848404,
+    "nll_per_token": 3.9458369219417526,
+    "perplexity": 51.71960527643658,
+    "bits_per_byte": 1.9298788461189367,
+    "next_token_accuracy": 0.33221611848967386
+  },
+  "original_lm_dev": {
+    "overall": {
+      "documents": 167,
+      "tokens": 106775,
+      "utf8_bytes": 255546,
+      "nll_per_token": 2.3309228194510734,
+      "perplexity": 10.287430595079242,
+      "bits_per_byte": 1.4050860602382584,
+      "next_token_accuracy": 0.5430952938421916
+    },
+    "domains": {
+      "zh_general": {
+        "documents": 117,
+        "tokens": 70485,
+        "utf8_bytes": 188886,
+        "nll_per_token": 2.9016548573738246,
+        "perplexity": 18.204245887083108,
+        "bits_per_byte": 1.5621301928558864,
+        "next_token_accuracy": 0.46133219834007233
+      },
+      "math_logic": {
+        "documents": 40,
+        "tokens": 20082,
+        "utf8_bytes": 41218,
+        "nll_per_token": 1.0421509019835349,
+        "perplexity": 2.8353089320498825,
+        "bits_per_byte": 0.7325296290436311,
+        "next_token_accuracy": 0.7298575839059854
+      },
+      "code": {
+        "documents": 10,
+        "tokens": 16208,
+        "utf8_bytes": 25442,
+        "nll_per_token": 1.445746977496359,
+        "perplexity": 4.245021894633253,
+        "bits_per_byte": 1.3287553058701609,
+        "next_token_accuracy": 0.6672630799605134
+      }
+    }
+  },
+  "chinese_tasks": {
+    "reading": {
+      "items": 32,
+      "correct": 26,
+      "skipped": 0,
+      "format_errors": 0,
+      "truncated_prompts": 0,
+      "accuracy": 0.8125
+    },
+    "writing_finish_reasons": {
+      "summary": {
+        "stop_token": 13,
+        "generation_limit": 19
+      },
+      "rewrite": {
+        "generation_limit": 28,
+        "stop_token": 4
+      }
+    }
+  },
+  "results_sha256": "4d535533bcd97c5eba15f721ffb2dc236354c17d76c009f45a979086762e381e"
+}

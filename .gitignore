@@ -1,0 +1,11 @@
+*.safetensors
+*.u16
+*.u32
+*.tar.gz
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+checkpoints/
+run.lock
+.venv/

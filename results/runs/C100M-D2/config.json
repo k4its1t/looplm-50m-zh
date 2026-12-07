@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "variant": "C",
+  "context": 512,
+  "repeats": 4,
+  "accumulation": 64,
+  "branch": "D2",
+  "pack_sha256": "ec69bfb59a2d0c08b46c7d2fa920f3dc7e9899506a7c565a118b4d694510e368",
+  "tokenizer_sha256": "b6fe1918c9f6fa550af36a36daaf244bb8e7567a70ff4b7936ec6297a967685c",
+  "data_manifest_sha256": "f4ca4b73e31d0ceaa9fcec474d85ad905c5b5bdf567bb137eed30f8f582b6391",
+  "total_tokens": 1000000,
+  "learning_rate": 0.0002,
+  "warmup_fraction": 0.02,
+  "seed": 42,
+  "checkpoint_every": 20,
+  "base_model_sha256": "5e293da2db9e114cc07652a4615d0571dca2f86779608102073acb16cc7ef972"
+}

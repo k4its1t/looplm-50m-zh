@@ -1,0 +1,57 @@
+{
+  "checkpoint": "./runs/C100M/checkpoints/step-00003052",
+  "model_sha256": "5e293da2db9e114cc07652a4615d0571dca2f86779608102073acb16cc7ef972",
+  "variant": "C",
+  "training_branch": null,
+  "training_tokens": 100000000,
+  "split": "dev",
+  "suite": "language_modeling",
+  "context": 512,
+  "repeats": 4,
+  "benchmark_input_sha256": "99556beb0d500fe57202a92595cdb6c2e7623163c71f9a686aa6b56963a9888b",
+  "item_limit": null,
+  "network_denied": true,
+  "seconds": 35.59739862510469,
+  "benchmarks": {
+    "language_modeling": {
+      "overall": {
+        "documents": 167,
+        "tokens": 106775,
+        "utf8_bytes": 255546,
+        "nll_per_token": 2.4959622198863824,
+        "perplexity": 12.13340290499593,
+        "bits_per_byte": 1.5045722204004996,
+        "next_token_accuracy": 0.5191945680168579
+      },
+      "domains": {
+        "zh_general": {
+          "documents": 117,
+          "tokens": 70485,
+          "utf8_bytes": 188886,
+          "nll_per_token": 3.0976700623863986,
+          "perplexity": 22.146291645041085,
+          "bits_per_byte": 1.667656620036171,
+          "next_token_accuracy": 0.43701496772362913
+        },
+        "math_logic": {
+          "documents": 40,
+          "tokens": 20082,
+          "utf8_bytes": 41218,
+          "nll_per_token": 1.1899976909647376,
+          "perplexity": 3.287073617405463,
+          "bits_per_byte": 0.8364513867099729,
+          "next_token_accuracy": 0.6977890648341799
+        },
+        "code": {
+          "documents": 10,
+          "tokens": 16208,
+          "utf8_bytes": 25442,
+          "nll_per_token": 1.4973814197377415,
+          "perplexity": 4.469968759780988,
+          "bits_per_byte": 1.3762114238229002,
+          "next_token_accuracy": 0.6552936821322803
+        }
+      }
+    }
+  }
+}

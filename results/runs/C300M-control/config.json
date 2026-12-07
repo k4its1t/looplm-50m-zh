@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "variant": "C",
+  "context": 512,
+  "repeats": 4,
+  "accumulation": 64,
+  "branch": null,
+  "pack_sha256": "f339daf959924909c7986aa0f4fc2978d000f6fde2db9a2b418c37dae23da086",
+  "tokenizer_sha256": "b6fe1918c9f6fa550af36a36daaf244bb8e7567a70ff4b7936ec6297a967685c",
+  "data_manifest_sha256": "f4ca4b73e31d0ceaa9fcec474d85ad905c5b5bdf567bb137eed30f8f582b6391",
+  "total_tokens": 100000000,
+  "learning_rate": 5e-05,
+  "warmup_fraction": 0.02,
+  "seed": 42,
+  "checkpoint_every": 100,
+  "base_model_sha256": "3afaac85661d6d9eba48450b3e7e983239ca2180efe9623a5d461b3828b138e7",
+  "prior_pretraining_tokens": 200000000,
+  "optimizer_step_offset": 6104,
+  "base_optimizer_sha256": "322e3553a84acf10f16d3ae46cf0079b073a77162aa4f60644a020aca3cedf30",
+  "start_learning_rate": 1e-05
+}

@@ -1,0 +1,540 @@
+{
+  "stage_steps": 300,
+  "stage_tokens": 9830400,
+  "network_denied": true,
+  "round3_dataset_sha256": "27ba549d9d321f7311df80735707854e97d74adfe48217fd4dd8fc39ca244e79",
+  "checkpoints": {
+    "base": {
+      "path": "./runs/C200M-enriched/checkpoints/step-00003052",
+      "model_sha256": "3afaac85661d6d9eba48450b3e7e983239ca2180efe9623a5d461b3828b138e7",
+      "metrics_file": "./evaluations/round3-baseline-C200M/summary.json"
+    },
+    "zh": {
+      "path": "./runs/C300M-zh/checkpoints/step-00000300",
+      "model_sha256": "c40908514320be5f0d865d3e5c12702eebf3df4285b0559c881a4fe03b30b793",
+      "metrics_file": "./runs/C300M-zh/evaluations/round3-dev-step-00000300-r4/summary.json"
+    },
+    "control": {
+      "path": "./runs/C300M-control/checkpoints/step-00000300",
+      "model_sha256": "4324ce07ea433250a73f2e4eee726362e0328fece44b7abbf6bffd01b519a7f7",
+      "metrics_file": "./runs/C300M-control/evaluations/round3-dev-step-00000300-r4/summary.json"
+    }
+  },
+  "web_dev_perplexity": {
+    "base": {
+      "overall": 51.71960527643658
+    },
+    "zh": {
+      "overall": 41.69600439777998
+    },
+    "control": {
+      "overall": 42.48067102693677
+    }
+  },
+  "original_dev_perplexity": {
+    "base": {
+      "overall": 10.287430595079242,
+      "code": 4.245021894633253,
+      "math_logic": 2.8353089320498825,
+      "zh_general": 18.204245887083108
+    },
+    "zh": {
+      "overall": 10.565058527312045,
+      "code": 4.355714793209493,
+      "math_logic": 2.9033972625396585,
+      "zh_general": 18.714791959291688
+    },
+    "control": {
+      "overall": 10.635281569411125,
+      "code": 4.4579664052758945,
+      "math_logic": 2.8328662287388346,
+      "zh_general": 18.935164122357104
+    }
+  },
+  "web_dev_site_bootstrap": [
+    {
+      "left": "zh",
+      "right": "control",
+      "sites": 207,
+      "samples": 12000,
+      "seed": 20261203,
+      "ppl_relative_percent": -1.847114488043823,
+      "percentile_95_interval": [
+        -2.072029457713407,
+        -1.622632335131115
+      ]
+    },
+    {
+      "left": "zh",
+      "right": "base",
+      "sites": 207,
+      "samples": 12000,
+      "seed": 20261203,
+      "ppl_relative_percent": -19.380660051602007,
+      "percentile_95_interval": [
+        -20.475343944068047,
+        -18.304436085457873
+      ]
+    },
+    {
+      "left": "control",
+      "right": "base",
+      "sites": 207,
+      "samples": 12000,
+      "seed": 20261203,
+      "ppl_relative_percent": -17.863504951591455,
+      "percentile_95_interval": [
+        -18.91470583948044,
+        -16.820841225285566
+      ]
+    }
+  ],
+  "year_extraction": {
+    "correct": {
+      "base": 26,
+      "zh": 22,
+      "control": 26
+    },
+    "items": 32,
+    "zh_vs_control": {
+      "items": 32,
+      "both_correct": 21,
+      "newly_correct": 1,
+      "newly_incorrect": 5,
+      "both_incorrect": 5,
+      "net_correct": -4
+    },
+    "zh_vs_base": {
+      "items": 32,
+      "both_correct": 21,
+      "newly_correct": 1,
+      "newly_incorrect": 5,
+      "both_incorrect": 5,
+      "net_correct": -4
+    },
+    "control_vs_base": {
+      "items": 32,
+      "both_correct": 24,
+      "newly_correct": 2,
+      "newly_incorrect": 2,
+      "both_incorrect": 4,
+      "net_correct": 0
+    }
+  },
+  "public_dev": {
+    "chid": {
+      "correct": {
+        "base": 81,
+        "zh": 89,
+        "control": 76
+      },
+      "items": 692,
+      "zh_vs_control": {
+        "items": 692,
+        "both_correct": 49,
+        "newly_correct": 40,
+        "newly_incorrect": 27,
+        "both_incorrect": 576,
+        "net_correct": 13
+      },
+      "zh_vs_base": {
+        "items": 692,
+        "both_correct": 48,
+        "newly_correct": 41,
+        "newly_incorrect": 33,
+        "both_incorrect": 570,
+        "net_correct": 8
+      },
+      "control_vs_base": {
+        "items": 692,
+        "both_correct": 43,
+        "newly_correct": 33,
+        "newly_incorrect": 38,
+        "both_incorrect": 578,
+        "net_correct": -5
+      }
+    },
+    "c3": {
+      "correct": {
+        "base": 92,
+        "zh": 88,
+        "control": 92
+      },
+      "items": 256,
+      "zh_vs_control": {
+        "items": 256,
+        "both_correct": 81,
+        "newly_correct": 7,
+        "newly_incorrect": 11,
+        "both_incorrect": 157,
+        "net_correct": -4
+      },
+      "zh_vs_base": {
+        "items": 256,
+        "both_correct": 74,
+        "newly_correct": 14,
+        "newly_incorrect": 18,
+        "both_incorrect": 150,
+        "net_correct": -4
+      },
+      "control_vs_base": {
+        "items": 256,
+        "both_correct": 79,
+        "newly_correct": 13,
+        "newly_incorrect": 13,
+        "both_incorrect": 151,
+        "net_correct": 0
+      }
+    }
+  },
+  "writing_generation_limit_reached": {
+    "base": {
+      "summary": 19,
+      "rewrite": 28
+    },
+    "zh": {
+      "summary": 21,
+      "rewrite": 21
+    },
+    "control": {
+      "summary": 19,
+      "rewrite": 15
+    }
+  },
+  "writing_sample_review": {
+    "rubric": {
+      "0": "fails the writing task or contains a major error",
+      "1": "partially accurate and useful",
+      "2": "accurate coverage, usable form and fluent writing"
+    },
+    "rater": "one review by Codex with randomized anonymous answers per item",
+    "grades": {
+      "overall": {
+        "items": 24,
+        "score_totals": {
+          "base": 0,
+          "zh": 0,
+          "control": 0
+        },
+        "score_distribution": {
+          "base": {
+            "0": 24
+          },
+          "zh": {
+            "0": 24
+          },
+          "control": {
+            "0": 24
+          }
+        },
+        "pilot_pairwise_counts": {
+          "zh": 0,
+          "control": 0
+        },
+        "tied_pilots": 24
+      },
+      "summary": {
+        "items": 12,
+        "score_totals": {
+          "base": 0,
+          "zh": 0,
+          "control": 0
+        },
+        "score_distribution": {
+          "base": {
+            "0": 12
+          },
+          "zh": {
+            "0": 12
+          },
+          "control": {
+            "0": 12
+          }
+        },
+        "pilot_pairwise_counts": {
+          "zh": 0,
+          "control": 0
+        },
+        "tied_pilots": 12
+      },
+      "rewrite": {
+        "items": 12,
+        "score_totals": {
+          "base": 0,
+          "zh": 0,
+          "control": 0
+        },
+        "score_distribution": {
+          "base": {
+            "0": 12
+          },
+          "zh": {
+            "0": 12
+          },
+          "control": {
+            "0": 12
+          }
+        },
+        "pilot_pairwise_counts": {
+          "zh": 0,
+          "control": 0
+        },
+        "tied_pilots": 12
+      }
+    },
+    "items": [
+      {
+        "id": "summary-02",
+        "kind": "summary",
+        "scores": {
+          "control": 0,
+          "zh": 0,
+          "base": 0
+        },
+        "blind_observations": "A反复写公共空间，B只重复一个景观短语，C生成表格标记。"
+      },
+      {
+        "id": "summary-03",
+        "kind": "summary",
+        "scores": {
+          "zh": 0,
+          "base": 0,
+          "control": 0
+        },
+        "blind_observations": "三个答案均为混淆留鸟和候鸟的片段，遗漏分类和迁徙差异。"
+      },
+      {
+        "id": "summary-05",
+        "kind": "summary",
+        "scores": {
+          "control": 0,
+          "base": 0,
+          "zh": 0
+        },
+        "blind_observations": "三个答案均陷入短语重复，未概括感应加热、急冷和设备评价。"
+      },
+      {
+        "id": "summary-06",
+        "kind": "summary",
+        "scores": {
+          "zh": 0,
+          "base": 0,
+          "control": 0
+        },
+        "blind_observations": "材料拼接了电商法与疫情。A和B改动日期并反复续写，C只保留日期并反复续写。"
+      },
+      {
+        "id": "summary-09",
+        "kind": "summary",
+        "scores": {
+          "zh": 0,
+          "control": 0,
+          "base": 0
+        },
+        "blind_observations": "三个答案均循环追问或同义反复，未概括词义和用法。"
+      },
+      {
+        "id": "summary-10",
+        "kind": "summary",
+        "scores": {
+          "base": 0,
+          "control": 0,
+          "zh": 0
+        },
+        "blind_observations": "A输出空行，B反复写小动作，C反复提出与主旨无关的问题。原材料措辞本身也有明显噪声。"
+      },
+      {
+        "id": "summary-12",
+        "kind": "summary",
+        "scores": {
+          "base": 0,
+          "control": 0,
+          "zh": 0
+        },
+        "blind_observations": "三个答案均重复同一未完成短语，缺少供需和成本信息。"
+      },
+      {
+        "id": "summary-18",
+        "kind": "summary",
+        "scores": {
+          "control": 0,
+          "base": 0,
+          "zh": 0
+        },
+        "blind_observations": "A和C只输出阅读提示，B复读一条不完整的末节文字，未归纳正文。"
+      },
+      {
+        "id": "summary-25",
+        "kind": "summary",
+        "scores": {
+          "zh": 0,
+          "base": 0,
+          "control": 0
+        },
+        "blind_observations": "A反复写检查，B和C只输出序号或列表残片。"
+      },
+      {
+        "id": "summary-28",
+        "kind": "summary",
+        "scores": {
+          "zh": 0,
+          "base": 0,
+          "control": 0
+        },
+        "blind_observations": "三个答案均继续重复第四位网友的话，未概括比分与球员表现。"
+      },
+      {
+        "id": "summary-29",
+        "kind": "summary",
+        "scores": {
+          "zh": 0,
+          "control": 0,
+          "base": 0
+        },
+        "blind_observations": "三个答案循环复述潘氏保护字样或问题，未保留剧目、两鼎及捐赠等主要信息。"
+      },
+      {
+        "id": "summary-32",
+        "kind": "summary",
+        "scores": {
+          "control": 0,
+          "zh": 0,
+          "base": 0
+        },
+        "blind_observations": "三个答案均以同语反复代替模型原理或用途。"
+      },
+      {
+        "id": "rewrite-05",
+        "kind": "rewrite",
+        "scores": {
+          "base": 0,
+          "control": 0,
+          "zh": 0
+        },
+        "blind_observations": "三个答案均循环列人名，未改写求助、援助和身份核查。"
+      },
+      {
+        "id": "rewrite-06",
+        "kind": "rewrite",
+        "scores": {
+          "control": 0,
+          "zh": 0,
+          "base": 0
+        },
+        "blind_observations": "三个答案在一两个词后结束，未陈述人物和情节。"
+      },
+      {
+        "id": "rewrite-10",
+        "kind": "rewrite",
+        "scores": {
+          "base": 0,
+          "control": 0,
+          "zh": 0
+        },
+        "blind_observations": "三个答案均重复被改错的利率结论，缺少主要事实及其关系。"
+      },
+      {
+        "id": "rewrite-14",
+        "kind": "rewrite",
+        "scores": {
+          "base": 0,
+          "control": 0,
+          "zh": 0
+        },
+        "blind_observations": "三个答案均循环写烘焙短语，并混在一起描述不同产品。"
+      },
+      {
+        "id": "rewrite-15",
+        "kind": "rewrite",
+        "scores": {
+          "zh": 0,
+          "control": 0,
+          "base": 0
+        },
+        "blind_observations": "A和C循环复读。B把粉材配比不当改成配比较大，还遗漏其他开裂因素。"
+      },
+      {
+        "id": "rewrite-18",
+        "kind": "rewrite",
+        "scores": {
+          "zh": 0,
+          "control": 0,
+          "base": 0
+        },
+        "blind_observations": "A和B只列出食材，C重复一个无关完整改写的短词。"
+      },
+      {
+        "id": "rewrite-22",
+        "kind": "rewrite",
+        "scores": {
+          "zh": 0,
+          "base": 0,
+          "control": 0
+        },
+        "blind_observations": "三个答案均重复术语，未转述材料中列举的条件。"
+      },
+      {
+        "id": "rewrite-23",
+        "kind": "rewrite",
+        "scores": {
+          "zh": 0,
+          "control": 0,
+          "base": 0
+        },
+        "blind_observations": "A只重复开头，B和C添加材料外的无关叙述。"
+      },
+      {
+        "id": "rewrite-24",
+        "kind": "rewrite",
+        "scores": {
+          "zh": 0,
+          "base": 0,
+          "control": 0
+        },
+        "blind_observations": "三个答案均重复笼统词句，遗漏课程、年龄和家长看法。"
+      },
+      {
+        "id": "rewrite-28",
+        "kind": "rewrite",
+        "scores": {
+          "base": 0,
+          "control": 0,
+          "zh": 0
+        },
+        "blind_observations": "材料开头夹有广告。三个答案都反复重复话题词，遗漏调查结论。"
+      },
+      {
+        "id": "rewrite-30",
+        "kind": "rewrite",
+        "scores": {
+          "base": 0,
+          "control": 0,
+          "zh": 0
+        },
+        "blind_observations": "三个答案均循环称呼或问候，未保留学习经过和机构信息。"
+      },
+      {
+        "id": "rewrite-32",
+        "kind": "rewrite",
+        "scores": {
+          "zh": 0,
+          "base": 0,
+          "control": 0
+        },
+        "blind_observations": "三个答案均在冲突、关系或投资字样上循环，关键事实和层次缺失。"
+      }
+    ]
+  },
+  "timing": {
+    "zh": {
+      "pilot_tps": 1190.2553479856451,
+      "last_100_step_tps": 1284.7880300056734,
+      "full_run_remaining_hours_from_pilot_mean": 21.04347706019565
+    },
+    "control": {
+      "pilot_tps": 1280.3020746045288,
+      "last_100_step_tps": 1259.7227906187372,
+      "full_run_remaining_hours_from_pilot_mean": 19.563438666494303
+    }
+  }
+}

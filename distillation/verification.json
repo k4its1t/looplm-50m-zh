@@ -1,0 +1,44 @@
+{
+  "rows_per_branch": 1000,
+  "attempts": 1143,
+  "attempts_by_task": {
+    "arithmetic": {
+      "trace": 5,
+      "format": 22,
+      "answer": 1,
+      "accepted": 250
+    },
+    "chain": {
+      "accepted": 250,
+      "answer": 70,
+      "format": 18
+    },
+    "state": {
+      "trace": 3,
+      "answer": 15,
+      "accepted": 250,
+      "format": 8
+    },
+    "retrieve": {
+      "accepted": 250,
+      "format": 1
+    }
+  },
+  "model_responses_verified_against_journal": 1000,
+  "stepwise_samples": {
+    "arithmetic": 250,
+    "state": 247
+  },
+  "heldout_overlap": 0,
+  "student_prompt_tokens": 82185,
+  "student_completion_tokens": {
+    "D1-program-answers.jsonl": 6270,
+    "D2-gemma-verified.jsonl": 31775
+  },
+  "max_student_sequence_tokens_with_bos_eos": {
+    "D1-program-answers.jsonl": 186,
+    "D2-gemma-verified.jsonl": 219
+  },
+  "journal_sha256": "3dd9d7e26ff886e7f7dec9565cc2db88316f780367faeb49c66e8d7876e3724b",
+  "manifest_sha256": "38cba47539afb844ab0b332d5ce226e0a36e07a782a2322661085e3c288de5a6"
+}

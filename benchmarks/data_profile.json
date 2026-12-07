@@ -1,0 +1,335 @@
+{
+  "training_capacity": {
+    "zh_general": {
+      "text_tokens_counted": 120252545,
+      "documents_counted": 50080,
+      "total_documents": 1268233,
+      "full_pool_counted": false,
+      "target_for_200m_mix": 120000000
+    },
+    "math_logic": {
+      "text_tokens_counted": 30022760,
+      "documents_counted": 62080,
+      "total_documents": 192564,
+      "full_pool_counted": false,
+      "target_for_200m_mix": 30000000
+    },
+    "code": {
+      "text_tokens_counted": 20679767,
+      "documents_counted": 1600,
+      "total_documents": 5533,
+      "full_pool_counted": false,
+      "target_for_200m_mix": 20000000
+    },
+    "instruction_qa": {
+      "text_tokens_counted": 20165172,
+      "documents_counted": 71520,
+      "total_documents": 86498,
+      "full_pool_counted": false,
+      "target_for_200m_mix": 20000000
+    }
+  },
+  "core_synthetic_train_text_tokens": 14203859,
+  "language_modeling_holdout": {
+    "dev": {
+      "documents": 167,
+      "text_tokens": 106775,
+      "by_domain": {
+        "zh_general": 70485,
+        "math_logic": 20082,
+        "code": 16208
+      }
+    },
+    "test": {
+      "documents": 698,
+      "text_tokens": 505630,
+      "by_domain": {
+        "zh_general": 352073,
+        "math_logic": 100475,
+        "code": 53082
+      }
+    }
+  },
+  "loopbench": {
+    "core/arithmetic/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 32408,
+      "max_tokens_with_bos_eos": 57,
+      "samples_over_256": 0
+    },
+    "core/arithmetic/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 4436,
+      "max_tokens_with_bos_eos": 49,
+      "samples_over_256": 0
+    },
+    "core/arithmetic/train": {
+      "samples": 50000,
+      "by_bucket": {
+        "train": 50000
+      },
+      "text_tokens": 1281145,
+      "max_tokens_with_bos_eos": 34,
+      "samples_over_256": 0
+    },
+    "core/chain/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 177117,
+      "max_tokens_with_bos_eos": 280,
+      "samples_over_256": 43
+    },
+    "core/chain/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 26362,
+      "max_tokens_with_bos_eos": 266,
+      "samples_over_256": 3
+    },
+    "core/chain/train": {
+      "samples": 50000,
+      "by_bucket": {
+        "train": 50000
+      },
+      "text_tokens": 5647059,
+      "max_tokens_with_bos_eos": 183,
+      "samples_over_256": 0
+    },
+    "core/state/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 61722,
+      "max_tokens_with_bos_eos": 101,
+      "samples_over_256": 0
+    },
+    "core/state/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 9040,
+      "max_tokens_with_bos_eos": 92,
+      "samples_over_256": 0
+    },
+    "core/state/train": {
+      "samples": 50000,
+      "by_bucket": {
+        "train": 50000
+      },
+      "text_tokens": 2300120,
+      "max_tokens_with_bos_eos": 58,
+      "samples_over_256": 0
+    },
+    "core/retrieve/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 168247,
+      "max_tokens_with_bos_eos": 265,
+      "samples_over_256": 20
+    },
+    "core/retrieve/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 25172,
+      "max_tokens_with_bos_eos": 258,
+      "samples_over_256": 2
+    },
+    "core/retrieve/train": {
+      "samples": 50000,
+      "by_bucket": {
+        "train": 50000
+      },
+      "text_tokens": 4975535,
+      "max_tokens_with_bos_eos": 156,
+      "samples_over_256": 0
+    },
+    "extended/graph/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 276256,
+      "max_tokens_with_bos_eos": 442,
+      "samples_over_256": 573
+    },
+    "extended/graph/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 41042,
+      "max_tokens_with_bos_eos": 430,
+      "samples_over_256": 89
+    },
+    "extended/graph/train": {
+      "samples": 5000,
+      "by_bucket": {
+        "train": 5000
+      },
+      "text_tokens": 958715,
+      "max_tokens_with_bos_eos": 281,
+      "samples_over_256": 163
+    },
+    "extended/copy/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 82894,
+      "max_tokens_with_bos_eos": 130,
+      "samples_over_256": 0
+    },
+    "extended/copy/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 12182,
+      "max_tokens_with_bos_eos": 124,
+      "samples_over_256": 0
+    },
+    "extended/copy/train": {
+      "samples": 5000,
+      "by_bucket": {
+        "train": 5000
+      },
+      "text_tokens": 314728,
+      "max_tokens_with_bos_eos": 84,
+      "samples_over_256": 0
+    },
+    "extended/sort/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 85940,
+      "max_tokens_with_bos_eos": 127,
+      "samples_over_256": 0
+    },
+    "extended/sort/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 12603,
+      "max_tokens_with_bos_eos": 123,
+      "samples_over_256": 0
+    },
+    "extended/sort/train": {
+      "samples": 5000,
+      "by_bucket": {
+        "train": 5000
+      },
+      "text_tokens": 324390,
+      "max_tokens_with_bos_eos": 88,
+      "samples_over_256": 0
+    },
+    "extended/dsl/test": {
+      "samples": 1000,
+      "by_bucket": {
+        "id_easy": 200,
+        "id_hard": 200,
+        "length_ood_low": 200,
+        "length_ood_high": 200,
+        "format_ood": 200
+      },
+      "text_tokens": 119075,
+      "max_tokens_with_bos_eos": 190,
+      "samples_over_256": 0
+    },
+    "extended/dsl/dev": {
+      "samples": 150,
+      "by_bucket": {
+        "id_easy": 30,
+        "id_hard": 30,
+        "length_ood_low": 30,
+        "length_ood_high": 30,
+        "format_ood": 30
+      },
+      "text_tokens": 17641,
+      "max_tokens_with_bos_eos": 182,
+      "samples_over_256": 0
+    },
+    "extended/dsl/train": {
+      "samples": 5000,
+      "by_bucket": {
+        "train": 5000
+      },
+      "text_tokens": 435762,
+      "max_tokens_with_bos_eos": 105,
+      "samples_over_256": 0
+    }
+  }
+}

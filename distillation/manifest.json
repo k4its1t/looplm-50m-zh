@@ -1,0 +1,196 @@
+{
+  "source": {
+    "manifest_sha256": "f4ca4b73e31d0ceaa9fcec474d85ad905c5b5bdf567bb137eed30f8f582b6391",
+    "files": {
+      "training/synthetic/core/arithmetic.jsonl.gz": "48f51ffa2508b0588f8c09c046069acc2d1334ffea44e5e6bae5865c3349f416",
+      "training/synthetic/core/chain.jsonl.gz": "399d455a24f90ae65f1ff6435de4f73e66967db1d3f5b3006b8bea7bb15c6c04",
+      "training/synthetic/core/state.jsonl.gz": "79ee8444be5749b52855fd91ca4d7f5ad1871c1bfeb21d972f2ea32e9a11e218",
+      "training/synthetic/core/retrieve.jsonl.gz": "9d0e7f72c29dff316c40f4efb83779bec32d75d5509ab53c3141df36fd331cef",
+      "benchmarks/loopbench/core/dev/arithmetic.jsonl": "a8526d5dabe55357f51c870275281222e2d9790e8c73232440181c4fdf51ad55",
+      "benchmarks/loopbench/core/test/arithmetic.jsonl": "982a3689e71e23b6235d48d25b1a9427b6da7cd46797bf227524a20c216a0045",
+      "benchmarks/loopbench/core/dev/chain.jsonl": "e657a12074c999737e97754719a46cdc4240b281100cdc87555b1c671613b91b",
+      "benchmarks/loopbench/core/test/chain.jsonl": "c7961f9e952cf91ac2ae9114ccf3d87ece4f19b62e069f52b65e3fa4b1bf7968",
+      "benchmarks/loopbench/core/dev/state.jsonl": "58fe6ba6e9ab64617f0626031240891257b2b3023b5d28428012bb1c6ee9e23f",
+      "benchmarks/loopbench/core/test/state.jsonl": "6c07f1fcb0aca5a1c70a23dfa8389c2395c9919e9ecf5e0df230991f1e1acb4e",
+      "benchmarks/loopbench/core/dev/retrieve.jsonl": "f2b194ea59a1d23185ab079e0e8341a61c9f1c9974b91c54f37d07d4331235ea",
+      "benchmarks/loopbench/core/test/retrieve.jsonl": "1d133eed5f4190da37b23f3f561ae8ad3a9a1c9fb10da90b84ceb24e2575f945"
+    }
+  },
+  "teacher": {
+    "repository": "google/gemma-4-E2B-it-qat-q4_0-gguf",
+    "revision": "675cff42a74c774d6cb76f76d8eacb49b48c9b93",
+    "gated": false,
+    "license": "apache-2.0",
+    "name": "gemma-4-E2B_q4_0-it.gguf",
+    "size": 3349516256,
+    "sha256": "fa401b55b07ee70a54c6dae3903c783a6e65064312529ea57175cb5f8dec6634"
+  },
+  "runtime": {
+    "repository": "ggml-org/llama.cpp",
+    "release": "b12870",
+    "name": "llama-b12870-bin-macos-arm64.tar.gz",
+    "size": 16968473,
+    "digest": "sha256:1851d7467a18c632bf720b7c99b2d32f181c51be6210e33e03ed6db8e8063660",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12870/llama-b12870-bin-macos-arm64.tar.gz",
+    "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12870"
+  },
+  "sampling_seed": 20261129,
+  "server_settings": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18238",
+    "--alias",
+    "looplm-gemma-teacher",
+    "--ctx-size",
+    "1536",
+    "--parallel",
+    "2",
+    "--n-gpu-layers",
+    "99",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "512",
+    "--ubatch-size",
+    "128",
+    "--flash-attn",
+    "on",
+    "--jinja",
+    "--reasoning",
+    "auto",
+    "--reasoning-budget",
+    "144",
+    "--no-context-shift",
+    "--no-webui"
+  ],
+  "server_settings_history": [
+    [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18238",
+      "--alias",
+      "looplm-gemma-teacher",
+      "--ctx-size",
+      "1536",
+      "--parallel",
+      "2",
+      "--n-gpu-layers",
+      "99",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--flash-attn",
+      "on",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--reasoning-budget",
+      "0",
+      "--chat-template-kwargs",
+      "{\"enable_thinking\":false}",
+      "--no-context-shift",
+      "--no-webui"
+    ],
+    [
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18238",
+      "--alias",
+      "looplm-gemma-teacher",
+      "--ctx-size",
+      "1536",
+      "--parallel",
+      "2",
+      "--n-gpu-layers",
+      "99",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--flash-attn",
+      "on",
+      "--jinja",
+      "--reasoning",
+      "auto",
+      "--reasoning-budget",
+      "144",
+      "--no-context-shift",
+      "--no-webui"
+    ]
+  ],
+  "quota": {
+    "arithmetic": {
+      "1_digit": 10,
+      "2_digits": 65,
+      "3_digits_no_carry": 45,
+      "3_digits_carry": 130
+    },
+    "chain": {
+      "1": 25,
+      "2": 50,
+      "3": 75,
+      "4": 100
+    },
+    "state": {
+      "2": 25,
+      "3": 50,
+      "4": 75,
+      "5": 100
+    },
+    "retrieve": {
+      "4-7": 40,
+      "8-11": 75,
+      "12-16": 135
+    }
+  },
+  "attempts_by_task": {
+    "arithmetic": {
+      "trace": 5,
+      "format": 22,
+      "answer": 1,
+      "accepted": 250
+    },
+    "chain": {
+      "accepted": 250,
+      "answer": 70,
+      "format": 18
+    },
+    "state": {
+      "trace": 3,
+      "answer": 15,
+      "accepted": 250,
+      "format": 8
+    },
+    "retrieve": {
+      "accepted": 250,
+      "format": 1
+    }
+  },
+  "output": {
+    "D1-program-answers.jsonl": {
+      "rows": 1000,
+      "sha256": "feb39f8d34e323053b4653c3707ee4fb1be836a1b5b555c47584e0aaa0e199da"
+    },
+    "D2-gemma-verified.jsonl": {
+      "rows": 1000,
+      "sha256": "70c6264f05ec5653bd14e0c05402816266a5d7983fec1895c966c85d2af02be5"
+    }
+  },
+  "prompt_tokens": 170240,
+  "completion_tokens": 16498,
+  "last_session_seconds": 356.74
+}

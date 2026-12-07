@@ -1,0 +1,267 @@
+{
+  "selection_split": "dev",
+  "selected_local": "2026-12-05T10:36:59+08:00",
+  "checkpoint": "./runs/C300M-zh/checkpoints/step-00003052",
+  "model_sha256": "6d7caaaeec700eb4cfde266d2a43cc99892f678d501e6aad555b4d8c270585b4",
+  "round3_dataset_sha256": "27ba549d9d321f7311df80735707854e97d74adfe48217fd4dd8fc39ca244e79",
+  "matched_public_dev_sample_sha256": "ca1ffed958d7a38e0dc421fff312d1c70e72d785985870605b4408f5f77d187e",
+  "selection_criteria": [
+    "Lowest Chinese web and original language-modeling development perplexity",
+    "Highest matched ChID score and joint-highest C3 reading score"
+  ],
+  "development": {
+    "C200M": {
+      "checkpoint": "./runs/C200M-enriched/checkpoints/step-00003052",
+      "model_sha256": "3afaac85661d6d9eba48450b3e7e983239ca2180efe9623a5d461b3828b138e7",
+      "cumulative_targets": 200000000,
+      "web_ppl": 51.71960527643658,
+      "original_ppl": 10.287430595079242,
+      "original_ppl_by_domain": {
+        "zh_general": 18.204245887083108,
+        "math_logic": 2.8353089320498825,
+        "code": 4.245021894633253
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 26,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.8125
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 13,
+          "generation_limit": 19
+        },
+        "rewrite": {
+          "generation_limit": 28,
+          "stop_token": 4
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 81,
+          "items": 692
+        },
+        "c3": {
+          "correct": 92,
+          "items": 256
+        }
+      },
+      "dev_summary": "./evaluations/round3-baseline-C200M/summary.json",
+      "dev_summary_sha256": "ab35a5c10407b57e4e4b92d0dc375da0cce676998fa48a26f73e98412d0fe2e4",
+      "public_dev_summary": "./runs/C200M-enriched/evaluations/dev-matched-public-sample-step-00003052-r4/C200M-enriched-public-summary.json",
+      "public_dev_summary_sha256": "1bdcbaf4be5cb5ab6e36950829c2688fefa57eef5016657fae5780858fe7d7dd"
+    },
+    "300": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00000300",
+      "model_sha256": "c40908514320be5f0d865d3e5c12702eebf3df4285b0559c881a4fe03b30b793",
+      "cumulative_targets": 209830400,
+      "web_ppl": 41.69600439777998,
+      "original_ppl": 10.565058527312045,
+      "original_ppl_by_domain": {
+        "zh_general": 18.714791959291688,
+        "math_logic": 2.9033972625396585,
+        "code": 4.355714793209493
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 22,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.6875
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 11,
+          "generation_limit": 21
+        },
+        "rewrite": {
+          "stop_token": 11,
+          "generation_limit": 21
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 89,
+          "items": 692
+        },
+        "c3": {
+          "correct": 88,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00000300-r4/summary.json",
+      "dev_summary_sha256": "243db264cd793da9f62b7a14d0e26da8cc2444520cec1c7c484510f853bb9a8c",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00000300-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "c086833c742116a489e4440e8fd0330d0e3936d787295db123978ae1f4ae22c6"
+    },
+    "1000": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00001000",
+      "model_sha256": "ef005b8579785ae37a3ae115a3d8964bce1a59ffef246abd807f083ef133c580",
+      "cumulative_targets": 232768000,
+      "web_ppl": 36.01856170373513,
+      "original_ppl": 10.61633176578652,
+      "original_ppl_by_domain": {
+        "zh_general": 18.816967313585142,
+        "math_logic": 2.830235427078651,
+        "code": 4.532738658763097
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 26,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.8125
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 14,
+          "generation_limit": 18
+        },
+        "rewrite": {
+          "stop_token": 14,
+          "generation_limit": 18
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 88,
+          "items": 692
+        },
+        "c3": {
+          "correct": 89,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00001000-r4/summary.json",
+      "dev_summary_sha256": "1966c2d2d8f87d8c70db916421ae8a1779f3c64b0061e6857aba650ecd04ea21",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00001000-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "c284bde7d4a846035ea6b48a2a12615b3bb117c21a1c747e337d5c1d361836a5"
+    },
+    "2000": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00002000",
+      "model_sha256": "5848b43a58bf2680279b8f8f60852334d8ca18478d5ca61a769f0d75c80aba37",
+      "cumulative_targets": 265536000,
+      "web_ppl": 32.68829188010521,
+      "original_ppl": 10.322414051180312,
+      "original_ppl_by_domain": {
+        "zh_general": 18.349252387491287,
+        "math_logic": 2.780124073711293,
+        "code": 4.297191497559968
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 24,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.75
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 10,
+          "generation_limit": 22
+        },
+        "rewrite": {
+          "generation_limit": 22,
+          "stop_token": 10
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 94,
+          "items": 692
+        },
+        "c3": {
+          "correct": 92,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00002000-r4/summary.json",
+      "dev_summary_sha256": "2b886d14cf8d389685858ba8e1a61d911b70589322526fc830be36814e823ec9",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00002000-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "f84e88227093f5d50447fdc4d2f2f5d9aa6b4e7dcee045aa022977175034635a"
+    },
+    "3052": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00003052",
+      "model_sha256": "6d7caaaeec700eb4cfde266d2a43cc99892f678d501e6aad555b4d8c270585b4",
+      "cumulative_targets": 300000000,
+      "web_ppl": 31.59373861850603,
+      "original_ppl": 10.111142142677418,
+      "original_ppl_by_domain": {
+        "zh_general": 17.98522877771854,
+        "math_logic": 2.704152096181606,
+        "code": 4.23421922078936
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 26,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.8125
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 8,
+          "generation_limit": 24
+        },
+        "rewrite": {
+          "generation_limit": 21,
+          "stop_token": 11
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 109,
+          "items": 692
+        },
+        "c3": {
+          "correct": 92,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00003052-r4/summary.json",
+      "dev_summary_sha256": "cfc7452242089d53d3761d20c85a71f401473e320908b5a18b5262a3e81c6962",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00003052-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "0bdd9a323d07261aa7e17e5fe67f40086253f4f9c35bc300981353488b4f6167"
+    }
+  },
+  "paired_web_ppl_change": [
+    {
+      "left": "3052",
+      "right": "C200M",
+      "sites": 207,
+      "samples": 12000,
+      "seed": 20261203,
+      "ppl_relative_percent": -38.91341890635017,
+      "percentile_95_interval": [
+        -40.39742106698097,
+        -37.425338647142716
+      ]
+    },
+    {
+      "left": "3052",
+      "right": "2000",
+      "sites": 207,
+      "samples": 12000,
+      "seed": 20261203,
+      "ppl_relative_percent": -3.3484565838246194,
+      "percentile_95_interval": [
+        -3.5058522028109684,
+        -3.1943715402178756
+      ]
+    }
+  ],
+  "planned_test": {
+    "split": "test",
+    "suite": "core",
+    "context": 512,
+    "repeats": 4,
+    "item_limit": null
+  }
+}

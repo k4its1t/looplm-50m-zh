@@ -1,0 +1,35 @@
+{
+  "model": "C100M-SFT",
+  "checkpoint": "./runs/C100M-SFT/checkpoints/step-00000375",
+  "model_sha256": "8da5f94db5d62a712dfca4f13b399d5dc68c657c398bbc8b0c84d332efabce0e",
+  "split": "dev",
+  "network_denied": true,
+  "context": 512,
+  "repeats": 4,
+  "fixed_sample_seed": 20261202,
+  "seconds": 71.715742166969,
+  "single_item_cross_check": {
+    "items": 22,
+    "max_absolute_log_likelihood_error": 2.384185791015625e-06,
+    "seconds": 5.094061374897137
+  },
+  "chid": {
+    "items": 692,
+    "correct": 94,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 3,
+    "accuracy": 0.13583815028901733,
+    "groups": 96,
+    "group_correct": 0,
+    "group_accuracy": 0.0
+  },
+  "c3": {
+    "items": 256,
+    "correct": 87,
+    "skipped": 0,
+    "format_errors": 0,
+    "truncated_prompts": 39,
+    "accuracy": 0.33984375
+  }
+}

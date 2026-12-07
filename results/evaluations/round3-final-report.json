@@ -1,0 +1,533 @@
+{
+  "checkpoint": "./runs/C300M-zh/checkpoints/step-00003052",
+  "model_sha256": "6d7caaaeec700eb4cfde266d2a43cc99892f678d501e6aad555b4d8c270585b4",
+  "weights_and_optimizer_sha256": {
+    "model.safetensors": "6d7caaaeec700eb4cfde266d2a43cc99892f678d501e6aad555b4d8c270585b4",
+    "optimizer.safetensors": "82c712b3210ffd207a17f6bef2a669fa9495124a4548c05c04264bb1ff0a8f93"
+  },
+  "training": {
+    "finished_local": "2026-12-05T02:27:40+08:00",
+    "round3_steps": 3052,
+    "round3_targets": 100000000,
+    "cumulative_targets": 300000000,
+    "update_seconds": 82330.33046131616,
+    "mean_target_tokens_per_second": 1214.619198534447
+  },
+  "development": {
+    "C200M": {
+      "checkpoint": "./runs/C200M-enriched/checkpoints/step-00003052",
+      "model_sha256": "3afaac85661d6d9eba48450b3e7e983239ca2180efe9623a5d461b3828b138e7",
+      "cumulative_targets": 200000000,
+      "web_ppl": 51.71960527643658,
+      "original_ppl": 10.287430595079242,
+      "original_ppl_by_domain": {
+        "zh_general": 18.204245887083108,
+        "math_logic": 2.8353089320498825,
+        "code": 4.245021894633253
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 26,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.8125
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 13,
+          "generation_limit": 19
+        },
+        "rewrite": {
+          "generation_limit": 28,
+          "stop_token": 4
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 81,
+          "items": 692
+        },
+        "c3": {
+          "correct": 92,
+          "items": 256
+        }
+      },
+      "dev_summary": "./evaluations/round3-baseline-C200M/summary.json",
+      "dev_summary_sha256": "ab35a5c10407b57e4e4b92d0dc375da0cce676998fa48a26f73e98412d0fe2e4",
+      "public_dev_summary": "./runs/C200M-enriched/evaluations/dev-matched-public-sample-step-00003052-r4/C200M-enriched-public-summary.json",
+      "public_dev_summary_sha256": "1bdcbaf4be5cb5ab6e36950829c2688fefa57eef5016657fae5780858fe7d7dd"
+    },
+    "300": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00000300",
+      "model_sha256": "c40908514320be5f0d865d3e5c12702eebf3df4285b0559c881a4fe03b30b793",
+      "cumulative_targets": 209830400,
+      "web_ppl": 41.69600439777998,
+      "original_ppl": 10.565058527312045,
+      "original_ppl_by_domain": {
+        "zh_general": 18.714791959291688,
+        "math_logic": 2.9033972625396585,
+        "code": 4.355714793209493
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 22,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.6875
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 11,
+          "generation_limit": 21
+        },
+        "rewrite": {
+          "stop_token": 11,
+          "generation_limit": 21
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 89,
+          "items": 692
+        },
+        "c3": {
+          "correct": 88,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00000300-r4/summary.json",
+      "dev_summary_sha256": "243db264cd793da9f62b7a14d0e26da8cc2444520cec1c7c484510f853bb9a8c",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00000300-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "c086833c742116a489e4440e8fd0330d0e3936d787295db123978ae1f4ae22c6"
+    },
+    "1000": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00001000",
+      "model_sha256": "ef005b8579785ae37a3ae115a3d8964bce1a59ffef246abd807f083ef133c580",
+      "cumulative_targets": 232768000,
+      "web_ppl": 36.01856170373513,
+      "original_ppl": 10.61633176578652,
+      "original_ppl_by_domain": {
+        "zh_general": 18.816967313585142,
+        "math_logic": 2.830235427078651,
+        "code": 4.532738658763097
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 26,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.8125
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 14,
+          "generation_limit": 18
+        },
+        "rewrite": {
+          "stop_token": 14,
+          "generation_limit": 18
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 88,
+          "items": 692
+        },
+        "c3": {
+          "correct": 89,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00001000-r4/summary.json",
+      "dev_summary_sha256": "1966c2d2d8f87d8c70db916421ae8a1779f3c64b0061e6857aba650ecd04ea21",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00001000-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "c284bde7d4a846035ea6b48a2a12615b3bb117c21a1c747e337d5c1d361836a5"
+    },
+    "2000": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00002000",
+      "model_sha256": "5848b43a58bf2680279b8f8f60852334d8ca18478d5ca61a769f0d75c80aba37",
+      "cumulative_targets": 265536000,
+      "web_ppl": 32.68829188010521,
+      "original_ppl": 10.322414051180312,
+      "original_ppl_by_domain": {
+        "zh_general": 18.349252387491287,
+        "math_logic": 2.780124073711293,
+        "code": 4.297191497559968
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 24,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.75
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 10,
+          "generation_limit": 22
+        },
+        "rewrite": {
+          "generation_limit": 22,
+          "stop_token": 10
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 94,
+          "items": 692
+        },
+        "c3": {
+          "correct": 92,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00002000-r4/summary.json",
+      "dev_summary_sha256": "2b886d14cf8d389685858ba8e1a61d911b70589322526fc830be36814e823ec9",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00002000-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "f84e88227093f5d50447fdc4d2f2f5d9aa6b4e7dcee045aa022977175034635a"
+    },
+    "3052": {
+      "checkpoint": "./runs/C300M-zh/checkpoints/step-00003052",
+      "model_sha256": "6d7caaaeec700eb4cfde266d2a43cc99892f678d501e6aad555b4d8c270585b4",
+      "cumulative_targets": 300000000,
+      "web_ppl": 31.59373861850603,
+      "original_ppl": 10.111142142677418,
+      "original_ppl_by_domain": {
+        "zh_general": 17.98522877771854,
+        "math_logic": 2.704152096181606,
+        "code": 4.23421922078936
+      },
+      "year_extraction": {
+        "items": 32,
+        "correct": 26,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.8125
+      },
+      "writing_finish_reasons": {
+        "summary": {
+          "stop_token": 8,
+          "generation_limit": 24
+        },
+        "rewrite": {
+          "generation_limit": 21,
+          "stop_token": 11
+        }
+      },
+      "public_dev": {
+        "chid": {
+          "correct": 109,
+          "items": 692
+        },
+        "c3": {
+          "correct": 92,
+          "items": 256
+        }
+      },
+      "dev_summary": "./runs/C300M-zh/evaluations/round3-dev-step-00003052-r4/summary.json",
+      "dev_summary_sha256": "cfc7452242089d53d3761d20c85a71f401473e320908b5a18b5262a3e81c6962",
+      "public_dev_summary": "./runs/C300M-zh/evaluations/dev-matched-public-sample-step-00003052-r4/C300M-zh-public-summary.json",
+      "public_dev_summary_sha256": "0bdd9a323d07261aa7e17e5fe67f40086253f4f9c35bc300981353488b4f6167"
+    }
+  },
+  "relative_to_second_round_dev_percent": {
+    "web_ppl": -38.91341890635016,
+    "original_ppl": -1.713629567388264
+  },
+  "development_writing_review": {
+    "items": 24,
+    "summary_tasks": 12,
+    "rewrite_tasks": 12,
+    "protocol": "Fixed development writing prompts, randomized anonymous pairs, one Codex review, greedy generation at 96 tokens",
+    "unit": "Usable task responses with accurate core content and requested format",
+    "usable": {
+      "C200M": 0,
+      "3052": 0
+    },
+    "ballot_sha256": "5f8081b31f0c2a409dd350e852b50018b01b7dc8b2dd914275efd4dbb8c96cd4",
+    "observations_by_prompt": {
+      "summary-02": "输出为表格标记或重复景观短语。",
+      "summary-03": "留鸟与候鸟的英文说明混淆。",
+      "summary-05": "只循环设备或产量短语，遗漏感应与淬火过程。",
+      "summary-06": "错误日期和重复续写。原文拼接电商法与疫情。",
+      "summary-09": "反复追问或循环语气短语，遗漏词义与用法。",
+      "summary-10": "空白或重复局部词句。网页原文存在噪声。",
+      "summary-12": "循环同一不完整短语，遗漏供需和成本信息。",
+      "summary-18": "照录残缺标题或末节局部文字。",
+      "summary-25": "仅有序号或表格残片。",
+      "summary-28": "循环末位评论中的短语。",
+      "summary-29": "重复收藏家或保护字样，遗漏剧目、两鼎与捐赠。",
+      "summary-32": "循环标题或同语反复，遗漏原理和用途。",
+      "rewrite-05": "循环列人名，遗漏救助过程。",
+      "rewrite-06": "孤立词语或反复写观点开头，遗漏人物和创作过程。",
+      "rewrite-10": "混淆美联储及本港利率并循环。",
+      "rewrite-14": "循环写商品，遗漏材料主体。",
+      "rewrite-15": "开裂和粉材字样反复出现，未保留起因。",
+      "rewrite-18": "词语循环或括号残片。",
+      "rewrite-22": "循环复述术语和局部条件。",
+      "rewrite-23": "循环写无关判断。",
+      "rewrite-24": "循环普通词或只生成序号加空格。",
+      "rewrite-28": "循环写话题，遗漏调查比例。原文夹有广告。",
+      "rewrite-30": "反复写机构或只输出机构名。",
+      "rewrite-32": "循环重复，或仅给出正确但笼统的影响描述。"
+    }
+  },
+  "heldout": {
+    "language_modeling": {
+      "overall": {
+        "documents": 698,
+        "tokens": 505630,
+        "utf8_bytes": 1239702,
+        "nll_per_token": 2.450683938721769,
+        "perplexity": 11.596275149237036,
+        "bits_per_byte": 1.4420402256687723,
+        "next_token_accuracy": 0.5314755849138698
+      },
+      "domains": {
+        "zh_general": {
+          "documents": 482,
+          "tokens": 352073,
+          "utf8_bytes": 955723,
+          "nll_per_token": 3.068307196525162,
+          "perplexity": 21.50546731495231,
+          "bits_per_byte": 1.630699961160864,
+          "next_token_accuracy": 0.43973266907715164
+        },
+        "math_logic": {
+          "documents": 202,
+          "tokens": 100475,
+          "utf8_bytes": 209552,
+          "nll_per_token": 1.0057687999974378,
+          "perplexity": 2.7340083706888034,
+          "bits_per_byte": 0.6957270720023305,
+          "next_token_accuracy": 0.7395770092062702
+        },
+        "code": {
+          "documents": 14,
+          "tokens": 53082,
+          "utf8_bytes": 74427,
+          "nll_per_token": 1.089193703212805,
+          "perplexity": 2.9718768914836917,
+          "bits_per_byte": 1.1207181999711333,
+          "next_token_accuracy": 0.7460721148411891
+        }
+      }
+    },
+    "loopbench_core": {
+      "overall": {
+        "items": 4000,
+        "correct": 180,
+        "skipped": 0,
+        "format_errors": 800,
+        "truncated_prompts": 0,
+        "accuracy": 0.045
+      },
+      "task:arithmetic": {
+        "items": 1000,
+        "correct": 3,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.003
+      },
+      "regime:id": {
+        "items": 1600,
+        "correct": 129,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.080625
+      },
+      "arithmetic:id": {
+        "items": 400,
+        "correct": 3,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0075
+      },
+      "regime:length_ood": {
+        "items": 1600,
+        "correct": 51,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.031875
+      },
+      "arithmetic:length_ood": {
+        "items": 400,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "regime:format_ood": {
+        "items": 800,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 800,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "arithmetic:format_ood": {
+        "items": 200,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "task:chain": {
+        "items": 1000,
+        "correct": 88,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.088
+      },
+      "chain:id": {
+        "items": 400,
+        "correct": 58,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.145
+      },
+      "chain:length_ood": {
+        "items": 400,
+        "correct": 30,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.075
+      },
+      "chain:format_ood": {
+        "items": 200,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "task:state": {
+        "items": 1000,
+        "correct": 12,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.012
+      },
+      "state:id": {
+        "items": 400,
+        "correct": 8,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.02
+      },
+      "state:length_ood": {
+        "items": 400,
+        "correct": 4,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.01
+      },
+      "state:format_ood": {
+        "items": 200,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      },
+      "task:retrieve": {
+        "items": 1000,
+        "correct": 77,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.077
+      },
+      "retrieve:id": {
+        "items": 400,
+        "correct": 60,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.15
+      },
+      "retrieve:length_ood": {
+        "items": 400,
+        "correct": 17,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 0,
+        "accuracy": 0.0425
+      },
+      "retrieve:format_ood": {
+        "items": 200,
+        "correct": 0,
+        "skipped": 0,
+        "format_errors": 200,
+        "truncated_prompts": 0,
+        "accuracy": 0.0
+      }
+    },
+    "public": {
+      "chid": {
+        "items": 23209,
+        "correct": 3348,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 206,
+        "accuracy": 0.14425438407514327,
+        "groups": 3231,
+        "group_accuracy": 0.0009285051067780873,
+        "files": [
+          "benchmarks/public/chid/clue/test1.0.json",
+          "benchmarks/public/chid/clue/test1.0_answer.json"
+        ]
+      },
+      "c3": {
+        "items": 3892,
+        "correct": 1393,
+        "skipped": 0,
+        "format_errors": 0,
+        "truncated_prompts": 592,
+        "accuracy": 0.3579136690647482,
+        "files": [
+          "benchmarks/public/c3/clue/test1.0.json",
+          "benchmarks/public/c3/clue/test1.0_answer.json"
+        ]
+      }
+    },
+    "chid_fully_correct_groups": 3,
+    "loopbench_finish_reasons": {
+      "stop_token": 3527,
+      "generation_limit": 473
+    },
+    "reference_inference_spot_check": {
+      "greedy_prompts": 32,
+      "chid_groups": 8,
+      "chid_blanks": 56,
+      "c3_prompts": 24,
+      "max_absolute_choice_log_probability_error": 3.814697265625e-06
+    },
+    "network_denied": true
+  },
+  "selection": {
+    "file": "./evaluations/round3-final-selection.json",
+    "sha256": "b29c3807518dc377262789a53901e57f9ac068a9aaee4f04a01a1eaf6611f42e"
+  },
+  "test_summary": {
+    "file": "./runs/C300M-zh/evaluations/test-core-step-00003052-r4/summary.json",
+    "sha256": "9c6ce72069a9981a0bcb011def66461f90d38687410ad915a3ebeb0dbf6d5468"
+  }
+}

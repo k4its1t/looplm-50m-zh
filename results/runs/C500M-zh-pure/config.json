@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "variant": "C",
+  "context": 512,
+  "repeats": 4,
+  "micro_batch": 2,
+  "accumulation": 32,
+  "branch": null,
+  "precision": "fp16_mixed",
+  "pack_sha256": "0942b68334e61a23a8e2f24b2e818967e6a0b2b66be017ac5486aed274da764c",
+  "tokenizer_sha256": "b6fe1918c9f6fa550af36a36daaf244bb8e7567a70ff4b7936ec6297a967685c",
+  "data_manifest_sha256": "f4ca4b73e31d0ceaa9fcec474d85ad905c5b5bdf567bb137eed30f8f582b6391",
+  "total_tokens": 200000000,
+  "learning_rate": 6e-05,
+  "warmup_fraction": 0.03,
+  "seed": 20261205,
+  "checkpoint_every": 100,
+  "base_model_sha256": "2356e171e8cdf67eb0f8a9620ba38c795785a3a3d9d4ff5a50a7e40f5a911daf",
+  "base_checkpoint": "./runs/C300M-zh-SFT/checkpoints/step-00000219"
+}

@@ -1,0 +1,88 @@
+{
+  "checkpoint": "./runs/C300M-zh/checkpoints/step-00001000",
+  "model_sha256": "ef005b8579785ae37a3ae115a3d8964bce1a59ffef246abd807f083ef133c580",
+  "network_denied": true,
+  "context": 512,
+  "repeats": 4,
+  "writing_max_new_tokens": 96,
+  "round3_dataset_sha256": "27ba549d9d321f7311df80735707854e97d74adfe48217fd4dd8fc39ca244e79",
+  "legacy_dev_sha256": "99556beb0d500fe57202a92595cdb6c2e7623163c71f9a686aa6b56963a9888b",
+  "stage_steps": 1000,
+  "stage_tokens": 32768000,
+  "cumulative_pretraining_tokens": 232768000,
+  "web_dev": {
+    "documents": 259,
+    "tokens": 287620,
+    "utf8_bytes": 848404,
+    "nll_per_token": 3.5840344084601483,
+    "perplexity": 36.01856170373513,
+    "bits_per_byte": 1.7529239868448219,
+    "next_token_accuracy": 0.37168833878033514
+  },
+  "original_lm_dev": {
+    "overall": {
+      "documents": 167,
+      "tokens": 106775,
+      "utf8_bytes": 255546,
+      "nll_per_token": 2.3623935480286384,
+      "perplexity": 10.61633176578652,
+      "bits_per_byte": 1.4240566935260186,
+      "next_token_accuracy": 0.5374760009365488
+    },
+    "domains": {
+      "zh_general": {
+        "documents": 117,
+        "tokens": 70485,
+        "utf8_bytes": 188886,
+        "nll_per_token": 2.934758979492664,
+        "perplexity": 18.816967313585142,
+        "bits_per_byte": 1.5799520742345114,
+        "next_token_accuracy": 0.455799106192807
+      },
+      "math_logic": {
+        "documents": 40,
+        "tokens": 20082,
+        "utf8_bytes": 41218,
+        "nll_per_token": 1.0403598979755104,
+        "perplexity": 2.830235427078651,
+        "bits_per_byte": 0.7312707293016486,
+        "next_token_accuracy": 0.7292102380241012
+      },
+      "code": {
+        "documents": 10,
+        "tokens": 16208,
+        "utf8_bytes": 25442,
+        "nll_per_token": 1.5113263172552593,
+        "perplexity": 4.532738658763097,
+        "bits_per_byte": 1.3890278826186884,
+        "next_token_accuracy": 0.6551085883514314
+      }
+    }
+  },
+  "chinese_tasks": {
+    "reading": {
+      "items": 32,
+      "correct": 26,
+      "skipped": 0,
+      "format_errors": 0,
+      "truncated_prompts": 0,
+      "accuracy": 0.8125
+    },
+    "writing_finish_reasons": {
+      "summary": {
+        "stop_token": 14,
+        "generation_limit": 18
+      },
+      "rewrite": {
+        "stop_token": 14,
+        "generation_limit": 18
+      }
+    }
+  },
+  "results_sha256": "ad2f8fa759ba374a957e469ff0443bd397a7d9e62f5a600452bddbe15f899055",
+  "relative_to_base": {
+    "web_ppl_change": -0.3035801121988616,
+    "original_ppl_change": 0.03197116788954091,
+    "web_improvement_reaches_reference": true
+  }
+}

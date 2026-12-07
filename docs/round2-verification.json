@@ -1,0 +1,85 @@
+{
+  "network_denied": true,
+  "parent_checkpoint": "./runs/C100M/checkpoints/step-00003052",
+  "parent_weights_sha256": "5e293da2db9e114cc07652a4615d0571dca2f86779608102073acb16cc7ef972",
+  "parent_optimizer_sha256": "adaf9988b36ab1bca8f5a2158dd93fd0be16ff2c60f24d3fa056319d2d9ef48a",
+  "previous_targets_excluded": 101000000,
+  "excluded_targets_by_domain": {
+    "zh_general": 60600000,
+    "math_logic": 15150000,
+    "code": 10100000,
+    "instruction_qa": 10100000,
+    "synthetic": 5050000
+  },
+  "new_pretraining_target_tokens": 100000000,
+  "cumulative_pretraining_target_tokens_on_completion": 200000000,
+  "pack_sha256": "49cc071a95873e6bea04783a84c8614e5de156f3e5cefad8caa4f1eda26d1fad",
+  "suffix_bytes_verified": true,
+  "expected_stage_updates": 3052,
+  "small_full_rebuild_test_passed": true,
+  "weight_and_adamw_match_at_stage_start": {
+    "model.safetensors": true,
+    "optimizer.safetensors": true
+  },
+  "scratch_smoke": {
+    "updates": [
+      {
+        "step": 1,
+        "tokens": 32768,
+        "targets": 32768,
+        "loss": 2.3045208929106593,
+        "gradient_norm": 0.6578218936920166,
+        "learning_rate": 3.114688e-05,
+        "seconds": 24.133935458026826,
+        "tokens_per_second": 1357.756179342956,
+        "mlx_peak_mib": 2632.0976181030273
+      },
+      {
+        "step": 2,
+        "tokens": 65536,
+        "targets": 32768,
+        "loss": 2.412246904335916,
+        "gradient_norm": 0.6907991170883179,
+        "learning_rate": 3.2293759999999996e-05,
+        "seconds": 23.898963166982867,
+        "tokens_per_second": 1371.1055065882513,
+        "mlx_peak_mib": 2632.0966453552246
+      }
+    ],
+    "verified_optimizer_steps": [
+      3052,
+      3053,
+      3054
+    ],
+    "resumed_after_step": 1
+  },
+  "available_bytes_at_verification": 91787374592,
+  "production_run_directory_present_at_verification": false,
+  "enriched": {
+    "pack_sha256": "53deb280fd635e56dad1eead77df7b7e547cf851de43465719f798663aea74f0",
+    "supplement_corpus_rows": 212061,
+    "supplement_corpus_target_tokens": 19068288,
+    "supplement_target_tokens_by_domain": {
+      "math_logic": 1999909,
+      "synthetic": 2999762
+    },
+    "stage_target_tokens": 100000000,
+    "expected_stage_updates": 3052,
+    "unique_instances_verified_against_existing_core_splits": true,
+    "respective_domain_target_counts_preserved": true,
+    "scratch_update": {
+      "targets": 32768,
+      "loss": 2.467533483169973,
+      "gradient_norm": 0.7025861144065857,
+      "learning_rate": 3.114688e-05,
+      "seconds": 24.164017832954414,
+      "tokens_per_second": 1356.0658755727138,
+      "mlx_peak_mib": 2632.0976181030273
+    },
+    "scratch_supplemental_targets_consumed": {
+      "math_supplement": 1024,
+      "reasoning_supplement": 1024
+    },
+    "production_run_directory_present_at_verification": false
+  }
+}
